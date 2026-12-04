@@ -13,8 +13,8 @@
 `TCP/IP` `Subnetting` `DNS` `HTTP`
 
 ## 📜 Certifications & Courses
-- ✅ CCNA — Black Horse Courses (Excellent)
 - ✅ Cisco Introduction to Cybersecurity
+- ✅ Fortinet NSE 4 — [Shahd Hamdy] ([Verify](https://www.credly.com/badges/34b03827-4d6b-4f26-ab08-733e92a04551/public_url))
 - 🔄 TryHackMe — SOC Level 1 Path (In Progress)
 
 ## 📫 Let's connect
